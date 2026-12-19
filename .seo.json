@@ -1,20 +1,20 @@
 {
   "name": "Elevator pitch",
-  "description": "Ett kortspel för grupper där du pitchar dig själv. Varje bild har en fråga, och en valfri timer på 30 eller 60 sekunder gör det till en hissfärd.",
-  "tagline": "Kortspel där du pitchar dig själv",
+  "description": "A card game for groups where you pitch yourself. Each picture has a question, and an optional 30 or 60 second timer turns it into an elevator ride.",
+  "tagline": "A card game where you pitch yourself",
   "languages": [
-    "sv",
-    "en"
+    "en",
+    "sv"
   ],
   "category": "GameApplication",
   "emoji": "🛗",
   "bg": "#EFE8DA",
   "fg": "#2B2118",
   "keywords": [
-    "kortspel",
+    "card game",
     "elevator pitch",
-    "isbrytare",
-    "icebreaker"
+    "icebreaker",
+    "kortspel"
   ],
   "url": "https://marcusmedina.github.io/Elevatorpitch/"
 }

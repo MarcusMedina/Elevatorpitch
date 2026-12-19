@@ -1,38 +1,42 @@
 # Elevator pitch
 
-Ett kortspel för grupper där du pitchar dig själv. Varje kort har en bild och en fråga. Du **beskriver dig själv** enligt bilden, eller **berättar en situation** som matchar bilden. Valfri timer på 30 eller 60 sekunder gör det till en hissfärd.
+A card game for groups where you pitch yourself. Each card shows a picture and a question. You either **describe yourself** as the picture, or **tell a situation** that fits it. An optional timer of 30 or 60 seconds turns it into an elevator ride.
 
-Spelet är en variant av Icebreakers med samma kortmotor och samma 45 bilder, men med nya frågor: varje bild har två frågor, så det blir 90 kort.
+It is a variant of [Icebreakers](https://github.com/MarcusMedina/icebreakers) with the same card engine and the same 45 pictures, but new questions: each picture has two questions, so there are 90 cards.
 
-Svenska och engelska. Språkknappen uppe till höger byter direkt.
+English is the default, and Swedish is one tap away: the language button in the top right switches at once, and your choice is remembered.
 
-## Spela
+Play it: https://marcusmedina.github.io/Elevatorpitch/
 
-Öppna `index.html` i en webbläsare. Allt ligger i en enda fil utan byggsteg. Spelet hämtar bara typsnittet Figtree och Lilita One från Google Fonts. Utan nätverk används reservtypsnitt.
+☕ [Buy me a coffee](https://ko-fi.com/marcusmedina)
 
-Funkar bra som GitHub Pages: sätt Pages till grenen `main`, mappen `/ (root)`.
+## Run it yourself
 
-## Flera telefoner
+Open `index.html` in a browser. Everything is in one file with no build step. The game only fetches the Figtree and Lilita One fonts from Google Fonts; offline, fallback fonts are used.
 
-Välj antal spelare och skriv ett gemensamt ord på alla telefoner. Ordet avgör hur korten delas upp, så ingen får samma kort. Språket påverkar inte uppdelningen, så ni kan spela på olika språk.
+It works as GitHub Pages: set Pages to branch `main`, folder `/ (root)`.
 
-Färdig länk per spelare, lägg till sist i adressen:
+## Several phones
 
-| Del | Betydelse |
+Pick the number of players and type the same word on every phone. The word decides how the cards are split, so nobody gets the same card. The language does not affect the split, so players can use different languages.
+
+Add a ready-made link per player at the end of the address:
+
+| Part | Meaning |
 | --- | --- |
-| `kod-pizza` | gemensamt ord |
-| `spelare-3` | antal spelare (2–4) |
-| `plats-2` | den här spelarens position |
-| `omgang-1` | omgång efter omblandning |
-| `tva-kort` | två kort per drag |
-| `eng` | engelska |
+| `kod-pizza` | shared word (`kod` = code) |
+| `spelare-3` | number of players, 2–4 |
+| `plats-2` | this player's position |
+| `omgang-1` | round after a reshuffle |
+| `tva-kort` | two cards per draw |
+| `eng` / `sve` | English / Swedish |
 
-Exempel: `index.html#kod-pizza-spelare-3-plats-2-eng`
+Example: `index.html#kod-pizza-spelare-3-plats-2-sve`
 
-## English
+## På svenska
 
-A card game for groups where you pitch yourself. Each card shows a picture and a question. You either describe yourself as the picture, or tell a situation that fits it. An optional 30 or 60 second timer turns it into an elevator ride. The language button in the top right switches between Swedish and English. Open `index.html` in a browser to play.
+Ett kortspel för grupper där du pitchar dig själv. Varje kort har en bild och en fråga. Du beskriver dig själv enligt bilden, eller berättar en situation som matchar bilden. Valfri timer på 30 eller 60 sekunder gör det till en hissfärd. Engelska är standard, och språkknappen uppe till höger byter till svenska.
 
-## Licens
+## Licence
 
-MIT, se [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
